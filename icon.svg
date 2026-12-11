@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <!-- Background: rounded square with deep dark fill -->
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#15181F"/>
+      <stop offset="100%" stop-color="#0A0B0E"/>
+    </linearGradient>
+    <linearGradient id="ring" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#33EBFF"/>
+      <stop offset="100%" stop-color="#0099AA"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#00E5FF" stop-opacity="0.25"/>
+      <stop offset="70%" stop-color="#00E5FF" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#00E5FF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Rounded square base -->
+  <rect x="8" y="8" width="240" height="240" rx="48" fill="url(#bg)" stroke="#23272F" stroke-width="2"/>
+
+  <!-- Centered cyan glow -->
+  <circle cx="128" cy="128" r="100" fill="url(#glow)"/>
+
+  <!-- Outer hexagonal vault ring -->
+  <polygon points="128,46 198,87 198,169 128,210 58,169 58,87"
+           fill="none" stroke="url(#ring)" stroke-width="4" stroke-linejoin="round"/>
+
+  <!-- Inner vault door circle -->
+  <circle cx="128" cy="128" r="52" fill="none" stroke="#00E5FF" stroke-width="3" opacity="0.85"/>
+
+  <!-- Lock keyhole -->
+  <circle cx="128" cy="118" r="10" fill="#00E5FF"/>
+  <rect x="124" y="118" width="8" height="22" fill="#00E5FF"/>
+
+  <!-- Tick marks around the dial -->
+  <g stroke="#00E5FF" stroke-width="2" stroke-linecap="round">
+    <line x1="128" y1="68" x2="128" y2="78"/>
+    <line x1="188" y1="128" x2="178" y2="128"/>
+    <line x1="128" y1="188" x2="128" y2="178"/>
+    <line x1="68" y1="128" x2="78" y2="128"/>
+  </g>
+
+  <!-- Wordmark V at the bottom -->
+  <text x="128" y="240" font-family="JetBrains Mono, Cascadia Code, monospace"
+        font-size="14" font-weight="700" fill="#00E5FF"
+        text-anchor="middle" letter-spacing="6">VAULTX</text>
+</svg>

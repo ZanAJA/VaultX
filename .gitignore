@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.venv/
+venv/
+.pytest_cache/
+
+# PyInstaller build artifacts
+build/
+dist/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# Local vault data — NEVER commit this
+.vaultx/
+
+# OS
+.DS_Store
+Thumbs.db

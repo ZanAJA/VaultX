@@ -1,0 +1,8 @@
+PyQt6>=6.5
+argon2-cffi>=23.1
+cryptography>=41.0
+requests>=2.31
+pyperclip>=1.8
+# CLI dependencies (for the original CLI version in vaultx_core.py)
+rich>=13.0
+questionary>=2.0
